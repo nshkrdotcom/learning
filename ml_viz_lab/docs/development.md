@@ -3,7 +3,7 @@
 ## Local Setup
 
 ```sh
-cd ~/p/g/n/learning/ml_viz_lab
+cd ../learning/ml_viz_lab
 mix setup
 mix phx.server
 ```

@@ -1,7 +1,7 @@
 {
   "runs": [
     {
-      "run_dir": "/home/home/p/g/n/learning/ml_research/local-mi-lab/runs/20260626_161445_gpt2_small_induction_heldout_seed10",
+      "run_dir": "ml_research/local-mi-lab/runs/20260626_161445_gpt2_small_induction_heldout_seed10",
       "seed": 10,
       "n_candidate_rows": 96,
       "n_family_rows": 576,
@@ -37,7 +37,7 @@
       }
     },
     {
-      "run_dir": "/home/home/p/g/n/learning/ml_research/local-mi-lab/runs/20260626_162154_gpt2_small_induction_heldout_seed11",
+      "run_dir": "ml_research/local-mi-lab/runs/20260626_162154_gpt2_small_induction_heldout_seed11",
       "seed": 11,
       "n_candidate_rows": 96,
       "n_family_rows": 576,
@@ -74,7 +74,7 @@
       }
     },
     {
-      "run_dir": "/home/home/p/g/n/learning/ml_research/local-mi-lab/runs/20260626_162753_gpt2_small_induction_heldout_seed12",
+      "run_dir": "ml_research/local-mi-lab/runs/20260626_162753_gpt2_small_induction_heldout_seed12",
       "seed": 12,
       "n_candidate_rows": 96,
       "n_family_rows": 576,

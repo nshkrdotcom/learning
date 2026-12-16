@@ -1,5 +1,5 @@
 {
-  "source_multiseed": "/home/home/p/g/n/learning/ml_research/local-mi-lab/reports/head_specific_induction_causality_v1/head_specific_multiseed_by_head.csv",
+  "source_multiseed": "ml_research/local-mi-lab/reports/head_specific_induction_causality_v1/head_specific_multiseed_by_head.csv",
   "n_candidates": 16,
   "candidate_groups": {
     "negative_control_no_effect": 3,

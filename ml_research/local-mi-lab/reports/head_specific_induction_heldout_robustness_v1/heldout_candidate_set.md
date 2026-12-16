@@ -2,7 +2,7 @@
 
 This candidate set was selected from prior multi-seed artifacts before held-out scoring.
 
-- Source: `/home/home/p/g/n/learning/ml_research/local-mi-lab/reports/head_specific_induction_causality_v1/head_specific_multiseed_by_head.csv`
+- Source: `ml_research/local-mi-lab/reports/head_specific_induction_causality_v1/head_specific_multiseed_by_head.csv`
 - Candidates: `16`
 - Groups: `{'negative_control_no_effect': 3, 'negative_control_nonspecific': 3, 'prior_raw_attention_failed': 5, 'random_comparison_replicated': 1, 'replicated_candidate': 4}`
 
